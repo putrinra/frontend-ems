@@ -1,0 +1,259 @@
+/* frontend-ems\src\pages\portal\efortech-portal.css */
+.portal-page {
+  min-height: 100vh;
+  background:
+    linear-gradient(
+      to right,
+      #cfe7ff 0%,
+      rgba(207, 231, 255, 0) 14%,
+      rgba(207, 231, 255, 0) 86%,
+      #cfe7ff 100%
+    ),
+    linear-gradient(
+      to bottom,
+      #d9f1ff 0%,
+      rgba(217, 241, 255, 0) 16%,
+      rgba(217, 241, 255, 0) 84%,
+      #d9f1ff 100%
+    ),
+    #f4f5f7;
+  color: #263442;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+.portal-topbar {
+  min-height: 68px;
+  border-bottom: 1px solid #cfd5dd;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 28px;
+}
+
+.portal-left,
+.portal-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.portal-logo {
+  width: 200px;
+  height: auto;
+}
+
+.portal-version,
+.portal-site,
+.portal-user {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: 0.1px;
+  color: #4a5561;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+.portal-divider {
+  color: #a6b0bb;
+}
+
+.portal-signout-btn {
+  border: 1px solid #b5c0cc;
+  background: #fff;
+  color: #29425c;
+  height: 34px;
+  border-radius: 8px;
+  padding: 0 14px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  cursor: pointer;
+}
+
+.portal-content {
+  max-width: 1120px;
+  margin: 40px auto 0;
+  padding: 0 22px 30px;
+}
+
+.portal-content h1 {
+  margin: 0;
+  font-size: 42px;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+.portal-content p {
+  margin: 6px 0 24px;
+  color: #677482;
+  font-size: 14px;
+}
+
+.portal-group {
+  border-top: 1px solid #d4d9df;
+  padding: 18px 0 16px;
+}
+
+.portal-group h2 {
+  margin: 0 0 16px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.portal-grid {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.portal-card {
+  flex: 0 0 auto;
+  min-width: 280px;
+  max-width: 360px;
+  width: fit-content;
+  border: 1px solid #d6dce4;
+  border-radius: 8px;
+  background: #fcfdff;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  min-height: 64px;
+  cursor: pointer;
+  text-align: left;
+}
+
+.portal-card:hover {
+  border-color: #9db6cf;
+  box-shadow: 0 2px 8px rgba(29, 57, 89, 0.1);
+}
+
+.portal-card-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 8px;
+  background: #0d5ea3;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+}
+
+.portal-card-icon svg {
+  width: 22px;
+  height: 22px;
+}
+
+.portal-card span {
+  font-size: 15px;
+  font-weight: 600;
+  color: #213041;
+}
+
+.portal-card-admin {
+  border-color: #d6dce4;
+}
+
+.portal-search-container {
+  position: relative;
+  width: 34px;
+  height: 34px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  overflow: hidden;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.portal-search-container.is-expanded {
+  width: 240px;
+  border-color: #b5c0cc;
+  background-color: #fcfdff;
+  cursor: text;
+}
+
+.portal-search-container.is-focused {
+  width: 240px;
+  border-color: #0d5ea3;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 2px rgba(13, 94, 163, 0.15);
+  cursor: text;
+}
+
+.portal-search-icon {
+  position: absolute;
+  left: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #677482;
+  transition: color 0.2s ease;
+  pointer-events: none;
+}
+
+.portal-search-container.is-focused .portal-search-icon {
+  color: #0d5ea3;
+}
+
+.portal-search-input {
+  width: 100%;
+  height: 100%;
+  padding: 0 12px 0 34px;
+  border: none;
+  background: transparent;
+  font-size: 13px;
+  outline: none;
+  color: #29425c;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.portal-search-container.is-expanded .portal-search-input,
+.portal-search-container.is-focused .portal-search-input {
+  opacity: 1;
+}
+
+@media (max-width: 760px) {
+  .portal-topbar {
+    padding: 10px 14px;
+    height: auto;
+    min-height: 58px;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .portal-logo {
+    width: 100px;
+  }
+
+  .portal-version,
+  .portal-site,
+  .portal-user {
+    font-size: 12px;
+  }
+
+  .portal-content {
+    margin-top: 24px;
+    padding: 0 14px 20px;
+  }
+
+  .portal-content h1 {
+    font-size: 28px;
+  }
+
+  .portal-grid {
+    display: grid;
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+  }
+
+  .portal-card {
+    width: 100%;
+    min-width: 0;
+    max-width: none;
+  }
+}
